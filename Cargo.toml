@@ -23,7 +23,7 @@ echonet-radar-core = { version = "0.0.0", path = "./echonet-radar-core" }
 echonet-radar-permissions = { version = "0.0.0", path = "./echonet-radar-permissions" }
 eframe = { version = "0.37", features = ["persistence"] }
 egui = "0.37"
-egui_extras = "0.37"
+egui_extras = "0.38"
 egui_kittest = "0.37"
 if-addrs = "0.15"
 ratatui = { version = "0.30", default-features = false, features = [
