@@ -21,7 +21,7 @@ echonet-lite-udp = { version = "0.0.0", path = "./echonet-lite-udp" }
 echonet-radar-cli = { version = "0.0.0", path = "./echonet-radar-cli" }
 echonet-radar-core = { version = "0.0.0", path = "./echonet-radar-core" }
 echonet-radar-permissions = { version = "0.0.0", path = "./echonet-radar-permissions" }
-eframe = { version = "0.37", features = ["persistence"] }
+eframe = { version = "0.38", features = ["persistence"] }
 egui = "0.37"
 egui_extras = "0.37"
 egui_kittest = "0.37"
